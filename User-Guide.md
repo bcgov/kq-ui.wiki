@@ -11,7 +11,7 @@ Table of Contents:
 
 ## API Key Request application
 
-The API Key Request application (KQ) provides a means to register your application with the BC Data Catalog and to request an API key.
+The API Key Request application (KQ) provides a means to register your application with the BC Data Catalog and to request an API key for a specific B.C. Government API. KQ is intended to support requests for production API keys, rather than developer API keys. The difference between production and developer API keys is described in the following [user guide](https://github.com/bcgov/gwa/wiki/Developer-Guide#developer-api-keys).
 
 
 ## Launch KQ
@@ -21,6 +21,12 @@ Navigate to [KQ](http://www2.gov.bc.ca/gov/content/data/about-data-management/da
 Coming soon - Version 1 URL
 
 ## API Key Type
+
+The first section of the KQ submission form allows you to select an API key type. 
+
+If you click on 'Production Key' the form will expand and prompt you for information.
+
+If you click on 'Developer Key' you will be re-directed to another application. A developer key for any supported API can be obtained from a separate application called the Developer Key application. Instructions for accessing and using the Developer Key application can be found [here](https://github.com/bcgov/gwa/wiki/Developer-Guide#developer-api-key-application).
 
 ## Select an API
 
