@@ -51,4 +51,4 @@ Once complete, click the 'Submit' button.
 
 You should now see the following text and receive an email shortly.
 
-"The API key request has been recorded. An email will be sent to you to verify the details of the request. The email will contain a link to indicate that you have verified the request. Once you have verified the request, it will be sent to the API owner for review and approval."
+"_The API key request has been recorded. An email will be sent to you to verify the details of the request. The email will contain a link to indicate that you have verified the request. Once you have verified the request, it will be sent to the API owner for review and approval._"
