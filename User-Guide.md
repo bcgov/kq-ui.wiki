@@ -5,9 +5,10 @@ Table of Contents:
 - [API Key Request application](#api-key-request-application)
 - [Step 1: Launch KQ](#step-1-launch-kq)
 - [Step 2: API Key Type](#step-2-api-key-type)
-- [Step 3: Select an API](#step-1-select-an-api)
+- [Step 3: Select an API](#step-3-select-an-api)
 - [Step 4: About your Application](#step-4-about-your-application)
-- [Step 5: Application Owner](#step-1-application-owner)
+- [Step 5: Application Owner](#step-5-application-owner)
+- [Step 6: Captcha](#step-6-captcha)
 
 ## API Key Request application
 
@@ -34,4 +35,14 @@ The second section will ask you to select an API from a list. This list is gener
 
 ## About your Application
 
+If you already have a metadata record in BCDC for your application, click 'yes' at the top of this section and provide the URL. The form will then pre-populate using this information.
+
+If you do not have a metadata record, the information you provide will be used to create a draft metadata record in BCDC for your application.
+
 ## Application Owner
+
+Within this section provide details about the owner of the application. If you are submitting this form on behalf of the application owner click 'No' to the question 'Are you the person listed above'. This will expand the form and allow you to provide your information including email and phone number. This will be used to send a verification email and a point of contact should there be issues with the submission.
+
+## Captcha
+
+Within the text box type the letters shown in the image. If the image is not clear click the 'Get a new image' button to generate a new one. The text box is case insensitive.
