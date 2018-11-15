@@ -19,6 +19,8 @@ The API Key Request application (KQ) provides a means to register your applicati
 
 Navigate to [KQ](http://www2.gov.bc.ca/gov/content/data/about-data-management/databc/databc-products-services) at the URL below or through the [DataBC homepage](http://www2.gov.bc.ca/gov/content/data/about-data-management/databc/databc-products-services).
 
+*Requires the use of a modern web browser such as Chrome, Firefox or Safari.
+
 Coming soon - Version 1 URL
 
 ## Step 2 API Key Type
